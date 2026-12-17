@@ -1,0 +1,14 @@
+
+*.class
+*.log
+target/
+build/
+out/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+config/database.properties
+src/database.properties
+bin/
